@@ -70,15 +70,6 @@ mock_provider "azurerm" {
   }
 }
 
-mock_provider "modtm" {
-  mock_data "modtm_module_source" {
-    defaults = {
-      module_source  = "registry.terraform.io/Azure/avm-res-compute-virtualmachine/azurerm"
-      module_version = "0.19.3"
-    }
-  }
-}
-
 mock_provider "random" {
   mock_resource "random_password" {
     defaults = {
@@ -104,7 +95,6 @@ run "jump_vm_default_providers" {
   providers = {
     azapi   = azapi
     azurerm = azurerm
-    modtm   = modtm
     random  = random
     tls     = tls
   }
@@ -131,7 +121,6 @@ run "jump_vm_aliased_providers" {
   providers = {
     azapi   = azapi.alternate
     azurerm = azurerm.alternate
-    modtm   = modtm
     random  = random
     tls     = tls
   }

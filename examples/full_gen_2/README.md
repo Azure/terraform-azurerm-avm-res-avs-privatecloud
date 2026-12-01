@@ -494,8 +494,6 @@ The following requirements are needed by this module:
 
 - <a name="requirement_local"></a> [local](#requirement\_local) (~> 2.5)
 
-- <a name="requirement_modtm"></a> [modtm](#requirement\_modtm) (~> 0.3)
-
 ## Resources
 
 The following resources are used by this module:
